@@ -5,7 +5,6 @@
 ## 👤 Autor del proyecto
 
 - **Nombre completo:** Ignacio Navarrete
-- **Sección:** (Escribe aquí tu sección)
 - **Carrera:** Analista En Programacion
 - **Sede:** Online
 
@@ -64,7 +63,7 @@ El proyecto fue desarrollado utilizando Programación Orientada a Objetos en Jav
 1. Clona el repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/TU-USUARIO/LlanquihueTour.git
+git https://github.com/naxo-prog/LlanquihueTourEFT
 ```
 
 2. Abre el proyecto en IntelliJ IDEA.
@@ -85,9 +84,9 @@ app.Main
 
 ---
 
-**Repositorio GitHub:** (Pega aquí el enlace cuando lo subas)
+**Repositorio GitHub:** https://github.com/naxo-prog/LlanquihueTourEFT
 
-**Fecha de entrega:** (Completa la fecha)
+**Fecha de entrega:** 19/07/2026
 
 ---
 
