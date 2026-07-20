@@ -1,0 +1,5 @@
+Volcán Osorno,Puerto Varas,45000,8
+Saltos del Petrohué,Ensenada,30000,5
+Isla de Chiloé,Chiloé,70000,12
+Lago Llanquihue,Puerto Varas,25000,3
+Frutillar,Frutillar,18000,2
